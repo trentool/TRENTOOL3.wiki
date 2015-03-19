@@ -5,4 +5,4 @@ To get started with TRENTOOL have a look at the example scripts that come with t
 
 Both scripts contain well-documented example analyses that work with the Lorenz data sets provided in the exampledata folder.
 
-For further information refer to the TRENTOOL manual and the MATLAB help for individual TRENTOOL functions.
+For further information refer to the TRENTOOL [manual](https://github.com/trentool/TRENTOOL3/blob/manual/TRENTOOL_3_3_2.pdf) and the MATLAB help for individual TRENTOOL functions.
