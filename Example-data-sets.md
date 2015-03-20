@@ -1,0 +1,1 @@
+We provide some example analysis scripts for the use of trentool with simulated as well as MEG data sets.
