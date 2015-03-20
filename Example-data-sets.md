@@ -12,7 +12,8 @@ To run an example script, download the [exampledata folder](https://github.com/t
 <pre><code>addpath('~/TRENTOOL3-master/')  % add TRENTOOL to your MATLAB path
 addpath('~/fieldtrip-20150205/');  % add FieldTrip to your MATLAB path
 ft_defaults;
+
 cd('~/TRENTOOL-exampledata/Lorenz_2_systems');  % navigate to the Lorenz example data set
 myOutputpath = '~/TRENTOOL_results/';  % define an output path for analysis results
 analyze_lorenz_2_systems_CPU(myOutputpath);  % run the analysis results
-plot_lorenz_2_systems_CPU(myOutputpath);</pre></code>  % plot analysis results
+plot_lorenz_2_systems_CPU(myOutputpath);  % plot analysis results</pre></code>
