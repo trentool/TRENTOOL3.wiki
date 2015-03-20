@@ -15,7 +15,7 @@ ft_defaults;
 
 cd('~/TRENTOOL-exampledata/Lorenz_2_systems');  % navigate to the Lorenz example data set
 myOutputpath = '~/TRENTOOL_results/';  % define an output path for analysis results
-analyze_lorenz_2_systems_CPU(myOutputpath);  % run the analysis results
+analyze_lorenz_2_systems_CPU(myOutputpath);  % run the analysis
 plot_lorenz_2_systems_CPU(myOutputpath);  % plot analysis results</pre></code>
 
 The example scripts will throw an error if the provided output path does not exist.
