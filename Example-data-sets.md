@@ -9,10 +9,10 @@ Every folder contains one or several data sets (.mat-files) together with an ana
 
 To run an example script, download the [exampledata folder](https://github.com/trentool/TRENTOOL3/archive/exampledata.zip), the current version of [TRENTOOL3](https://github.com/trentool/TRENTOOL3/archive/master.zip) and [FieldTrip](http://www.fieldtriptoolbox.org/). Extract the downloaded zip-files to your home folder.
 
-> addpath('~/TRENTOOL3-master/')
-> addpath('~/fieldtrip-20150205/');
-> ft_defaults;
-> cd('~/TRENTOOL-exampledata/Lorenz_2_systems');
-> myOutputpath = '~/TRENTOOL_results/';
-> analyze_lorenz_2_systems_CPU(myOutputpath)
-> plot_lorenz_2_systems_CPU(myOutputpath)
+<pre><code>addpath('~/TRENTOOL3-master/')
+addpath('~/fieldtrip-20150205/');
+ft_defaults;
+cd('~/TRENTOOL-exampledata/Lorenz_2_systems');
+myOutputpath = '~/TRENTOOL_results/';
+analyze_lorenz_2_systems_CPU(myOutputpath)
+plot_lorenz_2_systems_CPU(myOutputpath)</pre></code>
