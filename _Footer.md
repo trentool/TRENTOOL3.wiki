@@ -1,1 +1,1 @@
-[www.trentool.de](http://www.trentool.de/)
+Visit [www.trentool.de](http://www.trentool.de/) for more information.
