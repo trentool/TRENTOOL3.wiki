@@ -5,4 +5,4 @@ To get started with TRENTOOL have a look at the example scripts that come with t
 
 Both scripts contain well-documented example analyses that work with the [Lorenz data set](https://github.com/trentool/TRENTOOL3/blob/exampledata/Lorenz_2_systems/lorenz_1-2_45ms.mat) provided in the [exampledata folder](https://github.com/trentool/TRENTOOL3/tree/exampledata). The exampledata folder also contains further toy examples of transfer entropy analysis on different kinds of simulated and MEG data. Have a look at this [wiki page](https://github.com/trentool/TRENTOOL3/wiki/Example-data-sets) for further information on the example data sets.
 
-For further information refer to the TRENTOOL [manual](https://github.com/trentool/TRENTOOL3/blob/manual/TRENTOOL_3_3_2.pdf) and the MATLAB help for individual TRENTOOL functions.
+For further information refer to the TRENTOOL [manual](https://github.com/trentool/TRENTOOL3/blob/manual/TRENTOOL_doc.pdf) and the MATLAB help for individual TRENTOOL functions.
