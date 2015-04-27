@@ -6,7 +6,9 @@ What values are recommended for the parameter cfgTEP.
 *  **minnrtrials**: minimum no. trials needed for analysis, if the number of trials falls below this threshold because of trials being rejected due to a high ACT, analysis will abort (should at least be set to 12 to enable premutation statistics over trials)
 *  **ragtaurange**: range for the embedding delay tau used by the Ragwitz criterion to determine the optimal embedding - 0.2 to 0.5 are recommended values for standard MEEG data sets (this is in units of the ACT, i.e., round(0.3*ACT) is the number of samples used as tau for a trial)
 *  **ragdim**: range for the embedding dimension d used by the Ragwitz criterion to determine the optimal embedding - 2 to 12 are recommended values for standard MEEG data sets 
-*  **repPred**: This parameter determines how many data points are used for optimization of the embedding parameters by the Ragwitz criterion. TRENTOOL will use the first repPred points in each trial to optimize embedding parameters. This number should be as high as possible (depending on the values you chose for cfgTEP.actthrvalue, fgTEP.ragdim, cfgTEP.ragtaurange).
+*  **repPred**: This parameter determines how many data points are used for optimization of the embedding parameters by the Ragwitz criterion. TRENTOOL will use the first repPred points in each trial to optimize embedding parameters. This number should be as high as possible (depending on the values you chose for cfgTEP.actthrvalue, fgTEP.ragdim, cfgTEP.ragtaurange, see also [TRENTOOL ERROR: Not enough points in timeseries for current analysis settings](https://github.com/trentool/TRENTOOL3/wiki/TRENTOOL-ERROR:-Not-enough-points-in-timeseries-for-current-analysis-settings) for a discussion of these parameters).
+
+See also [How does the Ragwitz criterion optimize embedding parameters?](https://github.com/trentool/TRENTOOL3/wiki/Ragwitz%27-Criterion-for-Embedding-Parameter-Optimization) for further information on the Ragwitz criterion and necessary parameters.
 
 ***
 Go back to the [FAQ page](https://github.com/trentool/TRENTOOL3/wiki/FAQ).
