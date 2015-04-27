@@ -1,1 +1,1 @@
-Visit [www.trentool.de](http://www.trentool.de/) for more information.
+[TRENTOOL Wiki - Home](https://github.com/trentool/TRENTOOL3/wiki) -- Visit [www.trentool.de](http://www.trentool.de/) for more information.
