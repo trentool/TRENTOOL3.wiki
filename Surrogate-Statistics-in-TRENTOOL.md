@@ -12,6 +12,10 @@ TRENTOOL computes the surrogate statistics as follows [(Lindner, 2011)](http://w
 6. compare the distribution of differences obtained in (5) with the original difference obtained in (4)
 -> if `diff_orig` falls above the 97.5<sup>th</sup> or below the 2.5<sup>th</sup> percentile the TE value is considered significant with an alpha level of 0.05 % in a two-sided test
 
+***
+Go back to the [FAQ page](https://github.com/trentool/TRENTOOL3/wiki/FAQ).
+***
+
 ### Surrogate statistics for TE values estimated using the ensemble method
 
 When using the ensemble method ([Gomez-Herrero, 2010](http://arxiv.org/abs/1008.0539)) for TE estimation, surrogate statistics are computed as follows :
@@ -24,3 +28,6 @@ When using the ensemble method ([Gomez-Herrero, 2010](http://arxiv.org/abs/1008.
 -> if `diff_orig` falls above the 95<sup>th</sup> percentile the TE value is considered significant with an alpha level of 0.05 % in a one-sided test
 
 Note that this method is computationally more heavy, because the short cut used for trial data does not work if TE is estimated by pooling over trials (this results in a single TE value, so TE values can no longer be swapped between trials). To obtain a test distribution, TE has to be estimated for each created surrogate data set. This makes the ensemble method for TE estimation computationally very demanding and requires the use of a GPU for TE estimation (TE is estimated in parallel for original data and surrogate data on the GPU).
+
+***
+Go back to the [FAQ page](https://github.com/trentool/TRENTOOL3/wiki/FAQ).
