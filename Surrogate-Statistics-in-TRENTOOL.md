@@ -1,4 +1,4 @@
-# Surrogate Statistics in TRENTOOL 
+## Surrogate Statistics for Trial data (not using the ensemble method for TE estimation)
 
 TRENTOOL computes the surrogate statistics as follows [(Lindner, 2011)](http://www.biomedcentral.com/1471-2202/12/119):
 
