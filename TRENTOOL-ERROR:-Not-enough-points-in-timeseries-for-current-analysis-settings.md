@@ -4,7 +4,9 @@ If TEprepare throws the following error
 TRENTOOL ERROR: Not enough points in timeseries for current analysis settings: cfg.repPred too big, or max(cfg.ragdim)*max(cfg.ragtaurange) too big, or maximum u to big
 ```
 
-the input time series or specified time of interest (toi) is too short for the parameters you've set in `cfgTEP`, namely the time series is too short to accommodate the requested values for embedding parameter optimization with the [Ragwitz criterion](https://github.com/trentool/TRENTOOL3/wiki/Ragwitz%27-Criterion-for-Embedding-Parameter-Optimization). The relevant parameters are `actthrvalue`, `ragdim`, `ragtaurange`, and `repPred` - the Ragwitz criterion will test all possible combinations of values in ragdim and ragtau as a potential delay embedding. Here a problem occurs if the longest embedding requested by the given values is too long to fit into the time series. The longest embedding in samples is calculated as:
+the input time series or specified time of interest (toi) is too short for the parameters you've set in `cfgTEP`, namely the time series is too short to accommodate the requested values for embedding parameter optimization with the [Ragwitz criterion](https://github.com/trentool/TRENTOOL3/wiki/Ragwitz%27-Criterion-for-Embedding-Parameter-Optimization). 
+
+The relevant parameters are `actthrvalue`, `ragdim`, `ragtaurange`, and `repPred` - the Ragwitz criterion will test all possible combinations of values in ragdim and ragtau as a potential delay embedding. Here a problem occurs if the longest embedding requested by the given values is too long to fit into the time series. The longest embedding in samples is calculated as:
 
 ```
 dim = max(cfgTEP.ragdim);    % specified in cfgTEP.ragdim
