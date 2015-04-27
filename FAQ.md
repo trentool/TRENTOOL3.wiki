@@ -1,2 +1,3 @@
 * [How does the Ragwitz criterion optimize embedding parameters?](https://github.com/trentool/TRENTOOL3/wiki/Ragwitz%27-Criterion-for-Embedding-Parameter-Optimization)
+* [I get the following error: ``TRENTOOL ERROR: Not enough points in timeseries for current analysis settings`` - what do I do?](https://github.com/trentool/TRENTOOL3/wiki/TRENTOOL-ERROR:-Not-enough-points-in-timeseries-for-current-analysis-settings)
 * [How do surrogate statistics work in TRENTOOL?](https://github.com/trentool/TRENTOOL3/wiki/Surrogate-Statistics-in-TRENTOOL)
