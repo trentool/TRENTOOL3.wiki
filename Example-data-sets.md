@@ -1,7 +1,7 @@
 We provide some example analysis scripts for the use of trentool with simulated as well as MEG data sets. You can download the example data folder [here](https://github.com/trentool/TRENTOOL3_exampledata/archive/master.zip). The folder contains:
 
-* simulated data from two coupled Lorenz systems (folder 'Lorenz_2_systems')
-* simulated data from three coupled Lorenz systems (folder 'Lorenz_3_systems')
+* simulated data from two coupled Lorenz systems (folder ```Lorenz_2_systems```)
+* simulated data from three coupled Lorenz systems (folder ```Lorenz_3_systems```)
 * MEG data from three subjects performing a face detection task described in [Gruetzner (2010)](http://www.jneurosci.org/content/30/24/8342.short) (folder ```Mooney```)
 * simulated data from a sine wave coupled to an autoregressive process of order two (folder ```No_info```)
 
